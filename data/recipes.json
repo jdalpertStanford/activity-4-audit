@@ -1,0 +1,7 @@
+[
+  { "id": 1, "title": "Weeknight Pasta", "tags": ["dinner", "quick"], "minutes": 20 },
+  { "id": 2, "title": "Sunday Pancakes", "tags": ["breakfast", "sweet"], "minutes": 30 },
+  { "id": 3, "title": "Kale Caesar", "tags": ["lunch", "salad"], "minutes": 15 },
+  { "id": 4, "title": "Sheet Pan Chicken", "tags": ["dinner", "easy"], "minutes": 45 },
+  { "id": 5, "title": "Banana Bread", "tags": ["snack", "sweet"], "minutes": 60 }
+]
